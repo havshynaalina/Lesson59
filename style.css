@@ -163,6 +163,69 @@ img {
 }
 
 
+body {
+    margin: 0;
+    background-color: rgb(234, 231, 231);
+}
+
+.first_all {
+    display: flex;
+    margin: 150px;
+    gap: 100px;
+}
+
+.first {
+    position: relative;
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    background: rgb(255, 255, 255);
+}
+
+ .numder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+     position: absolute;
+     top: -20px;
+     right: -20px;
+
+     width: 40px;
+     height: 40px;
+     border-radius: 50%;
+     background-color: #000;
+     color: #fff;
+ }
+
+
+footer {
+    background-color: black;
+    padding: 20px 20px 0px 20px;
+}
+
+.pp {
+    display: flex;
+    justify-content: center;
+    color: whitesmoke;
+
+}
+
+.button {
+    background: rgb(56, 77, 168);
+    color: white;
+    border: 0px;
+    border-radius: 20px;
+    font-size: x-large;
+}
+
+.kokos {
+    display: flex;
+    justify-content: right;
+
+}
+
+
 @media (max-width: 768px) {
 
 
@@ -255,5 +318,18 @@ img {
         justify-content: center;
         flex-direction: column;
         align-items: center;
+    }
+
+    .first_all {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .goods h3 {
+        font-size: 24px;
+        margin-left: 210px;
+        margin-top: 60px;
     }
 }
